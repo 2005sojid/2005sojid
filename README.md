@@ -17,6 +17,16 @@ and like to take them all the way from a model to a tool people can actually use
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### ⚡ [cpu-speedup](https://github.com/2005sojid/cpu-speedup)
+Four popular models made 1.5x to 3.6x faster on an ordinary CPU, with no GPU and no retraining: object detection, speech to text, document search and re-ranking. Speed and quality measured before and after.
+
+`PyTorch` `OpenVINO` `INT8` `ONNX` `Whisper` `Benchmarks`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🛸 [drone-sim](https://github.com/2005sojid/drone-sim)
